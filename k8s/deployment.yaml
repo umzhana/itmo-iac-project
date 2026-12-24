@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: itmo-app-deployment
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: itmo-app
+  template:
+    metadata:
+      labels:
+        app: itmo-app
+    spec:
+      containers:
+      - name: itmo-app
+        # Убедись, что никнейм совпадает с твоим на Docker Hub!
+        image: yumame/itmo-app:v1
+        ports:
+        - containerPort: 5000
