@@ -87,9 +87,7 @@ PLAY RECAP *********************************************************************
 k8s-master : ok=11  changed=8  unreachable=0  failed=0
 k8s-worker : ok=11  changed=8  unreachable=0  failed=0
 ```
-!(doc/play-recap.png)
-> 📸 *[Скриншот: PLAY RECAP]*
-
+![PLAY RECAP](doc/play-recap.png)
 ---
 
 ### Пункт 3: Установка Kubernetes кластера
@@ -337,42 +335,3 @@ kubectl apply -f service.yaml
 ---
 
 *Выполнено в рамках учебного проекта по Infrastructure as Code, ИТМО, 2026*
-EOF
-```
-
----
-
-## 📝 Что нужно сделать после вставки
-
-1. **Замени скриншоты-заглушки** на реальные. Вставь их в папку `docs/` репозитория и замени строки вида `> 📸 *[Скриншот: ...]*` на:
-   ```markdown
-   ![terraform apply](docs/terraform-apply.png)
-   ```
-
-2. **Закоммить README:**
-   ```bash
-   cd ~/iac-project
-   git add README.md
-   git commit -m "docs: add comprehensive README with project report"
-   git push origin main
-   ```
-
-3. **Создай папку для скриншотов** и добавь туда свои изображения:
-   ```bash
-   mkdir -p docs
-   # Скопируй туда свои скриншоты
-   git add docs/
-   git commit -m "docs: add screenshots for report"
-   git push origin main
-   ```
-
----
-
-## 💡 Почему README лучше отдельного отчёта
-
-1. **Стандарт индустрии** — все IaC-проекты на GitHub имеют README
-2. **Живая документация** — обновляется вместе с кодом
-3. **Видно сразу** — преподаватель откроет репозиторий и сразу увидит отчёт
-4. **Markdown** — красиво рендерится на GitHub, поддерживает код, таблицы, картинки
-
-Если нужно что-то добавить или изменить в структуре — пиши, подправим! 🚀
