@@ -103,7 +103,7 @@ k8s-master             Ready    control-plane   2m44s   v1.30.14
 k8s-worker             Ready    <none>          49s     v1.30.14
 ```
 
-> 📸 *[Скриншот: kubectl get nodes]*
+> ![NODES](doc/kubectl-get-nodes.png)
 
 ---
 
@@ -136,7 +136,7 @@ docker build -t yumame/itmo-app:v1 .
 docker push yumame/itmo-app:v1
 ```
 
-> 📸 *[Скриншот: docker push]*
+> ![PUSH](doc/docker-push.png) 
 
 ---
 
@@ -177,7 +177,7 @@ $ curl http://130.193.35.247:30007
 Hello from ITMO! Pod hostname: itmo-app-deployment-6598b6d64f-5ns8r
 ```
 
-> 📸 *[Скриншот: kubectl get pods + curl]*
+> ![PODS](doc/kubectl-get-pods.png) 
 
 ---
 
@@ -192,7 +192,7 @@ git push origin main
 git push origin v1.0
 ```
 
-> 📸 *[Скриншот: GitHub с тегом v1.0]*
+> ![GIT](doc/git.png)
 
 ---
 
@@ -244,7 +244,7 @@ $ id intern
 uid=1003(intern) gid=1003(intern) groups=1003(intern),27(sudo),999(docker)
 ```
 
-> 📸 *[Скриншот: terraform plan + id intern]*
+> ![ID](doc/intern.png)
 
 ---
 
@@ -258,7 +258,7 @@ git push origin main
 git push origin v2.0
 ```
 
-> 📸 *[Скриншот: GitHub с тегом v2.0]*
+> ![GIT2](doc/git2.png)
 
 ---
 
