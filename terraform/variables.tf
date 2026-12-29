@@ -18,5 +18,5 @@ variable "subnet_id" {
 
 variable "master_cores" { default = 2 }
 variable "master_memory" { default = 4 } 
-variable "worker_cores" { default = 2 }
-variable "worker_memory" { default = 4 } 
+variable "worker_cores" { default = 4 }
+variable "worker_memory" { default = 8 } 

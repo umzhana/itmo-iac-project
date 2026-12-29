@@ -13,16 +13,13 @@ provider "yandex" {
   zone      = var.zone
 }
 
-# Получение ID образа Ubuntu 22.04 LTS
 data "yandex_compute_image" "ubuntu" {
   family = "ubuntu-2204-lts"
 }
 
-# Мастер-нода
 resource "yandex_compute_instance" "master" {
-  name                      = "k8s-master"
-  platform_id               = "standard-v2" # <-- ИСПРАВЛЕНО: современная платформа
-  allow_stopping_for_update = true           # <-- ДОБАВЛЕНО: разрешение на остановку при изменениях
+  name        = "k8s-master"
+  platform_id = "standard-v2"
 
   resources {
     cores  = var.master_cores
@@ -46,11 +43,9 @@ resource "yandex_compute_instance" "master" {
   }
 }
 
-# Воркер-нода
 resource "yandex_compute_instance" "worker" {
-  name                      = "k8s-worker"
-  platform_id               = "standard-v2" # <-- ИСПРАВЛЕНО
-  allow_stopping_for_update = true           # <-- ДОБАВЛЕНО
+  name        = "k8s-worker"
+  platform_id = "standard-v2"
 
   resources {
     cores  = var.worker_cores

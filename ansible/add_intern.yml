@@ -1,0 +1,17 @@
+---
+- name: Add intern user to all nodes
+  hosts: k8s
+  become: yes
+  tasks:
+    - name: Create intern user
+      user:
+        name: intern
+        shell: /bin/bash
+        groups: sudo, docker
+        append: yes
+
+    - name: Allow passwordless sudo for intern
+      copy:
+        dest: "/etc/sudoers.d/intern"
+        content: "intern ALL=(ALL) NOPASSWD:ALL"
+        mode: '0440'
