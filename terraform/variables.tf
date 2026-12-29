@@ -6,12 +6,10 @@ variable "folder_id" {
   default = "b1g57pk091ogigge2am4"
 }
 
-# МЕНЯЕМ ЗОНУ НА ru-central1-d
 variable "zone" {
   default = "ru-central1-d" 
 }
 
-# МЕНЯЕМ ID ПОДСЕТИ НА ТОТ, ЧТО ДЛЯ ЗОНЫ D (из твоего прошлого вывода)
 variable "subnet_id" {
   default = "fl8an43thlsbi4b52bb1" 
 }
